@@ -1,0 +1,15 @@
+.\out\os_core.o: ..\Micrium\uCOS-III\Source\os_core.c
+.\out\os_core.o: ..\Micrium\uCOS-III\Source\os.h
+.\out\os_core.o: ..\Micrium\OSConfig\os_cfg.h
+.\out\os_core.o: ..\Micrium\uC-CPU\cpu_core.h
+.\out\os_core.o: ..\Micrium\uC-CPU\ARM-Cortex-M4\cpu.h
+.\out\os_core.o: ..\Micrium\uC-CPU\cpu_def.h
+.\out\os_core.o: ..\Micrium\OSConfig\cpu_cfg.h
+.\out\os_core.o: ..\Micrium\uC-LIB\lib_def.h
+.\out\os_core.o: ..\Micrium\uC-LIB\lib_mem.h
+.\out\os_core.o: ..\Micrium\uC-CPU\cpu_core.h
+.\out\os_core.o: ..\Micrium\OSConfig\lib_cfg.h
+.\out\os_core.o: ..\Micrium\uC-LIB\lib_str.h
+.\out\os_core.o: ..\Micrium\uC-LIB\lib_ascii.h
+.\out\os_core.o: ..\Micrium\uCOS-III\Source\os_type.h
+.\out\os_core.o: ..\Micrium\uCOS-III\Ports\os_cpu.h

@@ -1,0 +1,9 @@
+.\out\arm_mat_scale_f32.o: ..\STM32F4xx\DSP_Lib\MatrixFunctions\arm_mat_scale_f32.c
+.\out\arm_mat_scale_f32.o: ..\STM32F4xx\CMSIS\arm_math.h
+.\out\arm_mat_scale_f32.o: ..\STM32F4xx\CMSIS\core_cm4.h
+.\out\arm_mat_scale_f32.o: d:\Keil\ARM\ARMCC\bin\..\include\stdint.h
+.\out\arm_mat_scale_f32.o: ..\STM32F4xx\CMSIS\core_cmInstr.h
+.\out\arm_mat_scale_f32.o: ..\STM32F4xx\CMSIS\core_cmFunc.h
+.\out\arm_mat_scale_f32.o: ..\STM32F4xx\CMSIS\core_cmSimd.h
+.\out\arm_mat_scale_f32.o: d:\Keil\ARM\ARMCC\bin\..\include\string.h
+.\out\arm_mat_scale_f32.o: d:\Keil\ARM\ARMCC\bin\..\include\math.h

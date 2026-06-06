@@ -1,0 +1,11 @@
+.\out\cpu_c.o: ..\Micrium\uC-CPU\ARM-Cortex-M4\cpu_c.c
+.\out\cpu_c.o: ..\Micrium\uC-CPU\ARM-Cortex-M4\cpu.h
+.\out\cpu_c.o: ..\Micrium\uC-CPU\cpu_def.h
+.\out\cpu_c.o: ..\Micrium\OSConfig\cpu_cfg.h
+.\out\cpu_c.o: ..\Micrium\uC-CPU\cpu_core.h
+.\out\cpu_c.o: ..\Micrium\uC-LIB\lib_def.h
+.\out\cpu_c.o: ..\Micrium\uC-LIB\lib_mem.h
+.\out\cpu_c.o: ..\Micrium\uC-CPU\cpu_core.h
+.\out\cpu_c.o: ..\Micrium\OSConfig\lib_cfg.h
+.\out\cpu_c.o: ..\Micrium\uC-LIB\lib_str.h
+.\out\cpu_c.o: ..\Micrium\uC-LIB\lib_ascii.h
